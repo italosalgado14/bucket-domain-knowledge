@@ -1,0 +1,34 @@
+# Domain Knowledge Bucket
+
+A personal collection of **plain-language explanations of industrial domains**, written for a software engineer who needs to:
+
+- talk with **customers** in their own language,
+- work with **domain engineers** who know the process deeply but do not program,
+- understand **which data matters** and why, before designing any software.
+
+The target level is **basic to intermediate**: enough to follow a technical meeting, ask good questions, and avoid naive mistakes. It is *not* a replacement for an expert.
+
+## Domains
+
+<div class="grid cards" markdown>
+
+-   :material-pickaxe: **Mining: Belt Granulometry**
+
+    ---
+
+    How rock size is measured on conveyor belts in a Chilean copper concentrator, why it matters for the mills, which variables are measured and controlled, and how a camera that only sees the surface can estimate the whole belt.
+
+    [:octicons-arrow-right-24: Start here](mining-granulometry/index.md) ·
+    [:material-play-circle-outline: Interactive lab](mining-granulometry/lab/index.md)
+
+-   :material-plus-box-outline: **Next domain**
+
+    ---
+
+    *To be added.*
+
+</div>
+
+## Sources
+
+Every domain has its sources listed in the [References](references/index.md) tab, including notes on how reliable each part is.

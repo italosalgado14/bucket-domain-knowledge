@@ -1,0 +1,28 @@
+*[PSD]: Particle Size Distribution — how much material (by mass) falls in each size range
+*[P80]: Size (mm or µm) through which 80% of the product mass passes
+*[F80]: Size through which 80% of the FEED mass passes
+*[P50]: Median size — 50% of the mass passes this size
+*[SAG]: Semi-Autogenous Grinding mill — large mill that uses the rock itself (plus some steel balls) as grinding media
+*[AG]: Autogenous Grinding mill — uses only rock as grinding media
+*[CSS]: Closed Side Setting — the smallest gap of a crusher; it controls product size
+*[OSS]: Open Side Setting — the largest gap of a crusher during its cycle
+*[ROM]: Run-Of-Mine — rock as it comes from the mine, before crushing
+*[tph]: Tonnes per hour
+*[ktpd]: Thousand tonnes per day
+*[kWh/t]: Kilowatt-hours of energy per tonne processed (specific energy)
+*[BWi]: Bond Work Index — lab measure of how much energy a rock needs to be ground (kWh/t)
+*[DCS]: Distributed Control System — the plant's main control platform (e.g. ABB 800xA, Emerson DeltaV, Honeywell)
+*[PLC]: Programmable Logic Controller — industrial computer controlling equipment locally
+*[SCADA]: Supervisory Control And Data Acquisition — operator screens and data collection
+*[OPC UA]: Industrial standard protocol for exchanging data between systems
+*[OPC]: Industrial standard protocol for exchanging data between systems
+*[PI]: AVEVA (formerly OSIsoft) PI — very common historian database in Chilean mines
+*[APC]: Advanced Process Control — supervisory control layer (often model-based or expert rules) above basic PID loops
+*[MPC]: Model Predictive Control
+*[PID]: Proportional-Integral-Derivative controller — the basic feedback control loop
+*[KPI]: Key Performance Indicator
+*[UCS]: Uniaxial Compressive Strength — how strong a rock is in compression (MPa)
+*[RQD]: Rock Quality Designation — how fractured the rock mass is
+*[TOS]: Theory Of Sampling (Pierre Gy)
+*[JKMRC]: Julius Kruttschnitt Mineral Research Centre (University of Queensland) — key comminution research centre
+*[LiDAR]: Light Detection And Ranging — laser-based 3D measurement

@@ -1,0 +1,107 @@
+site_name: Domain Knowledge Bucket
+site_url: https://italosalgado14.github.io/bucket-domain-knowledge/
+site_description: Plain-language explanations of industrial domains, written for engineers who build software for them.
+docs_dir: docs
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.tabs          # one top tab per domain
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.indexes       # section index.md becomes the section's landing page
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.tooltips         # hover a glossary abbreviation to see its meaning
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: brown
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: brown
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  icon:
+    logo: material/bucket-outline
+
+plugins:
+  - search
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.snippets:
+      auto_append:
+        - includes/abbreviations.md
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+extra_css:
+  - stylesheets/sim.css
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - javascripts/sims/common.js
+  - javascripts/sims/sag-model.js
+  - javascripts/sims/process.js
+  - javascripts/sims/psd-explorer.js
+  - javascripts/sims/belt-camera.js
+  - javascripts/sims/sag-mill.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
+nav:
+  - Home:
+      - index.md
+      - How to read this site: how-to-read.md
+  - "Mining: Belt Granulometry":
+      - mining-granulometry/index.md
+      - 1. Key concepts: mining-granulometry/key-concepts.md
+      - 2. The process flow: mining-granulometry/process-flow.md
+      - 3. Measuring on the belt: mining-granulometry/measuring-on-the-belt.md
+      - 4. From visible surface to whole belt: mining-granulometry/surface-to-volume.md
+      - 5. Variables to measure and control: mining-granulometry/variables.md
+      - 6. Numbers and rules of thumb: mining-granulometry/numbers.md
+      - 7. Talking with customers: mining-granulometry/talking-with-customers.md
+      - 8. Where software fits: mining-granulometry/where-software-fits.md
+      - 9. Glossary (EN / ES-CL): mining-granulometry/glossary.md
+      - 10. Check yourself: mining-granulometry/check-yourself.md
+      - Interactive lab:
+          - mining-granulometry/lab/index.md
+          - Process animation: mining-granulometry/lab/process.md
+          - Size curve explorer: mining-granulometry/lab/psd-explorer.md
+          - Belt camera simulator: mining-granulometry/lab/belt-camera.md
+          - SAG mill simulator: mining-granulometry/lab/sag-mill.md
+  - References:
+      - references/index.md
+      - "Mining: Belt Granulometry": references/mining-granulometry.md

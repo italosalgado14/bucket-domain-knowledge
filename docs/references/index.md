@@ -8,7 +8,7 @@ The pages in this site were **written by an AI assistant (Claude)** as a learnin
 
 **What this means for you:**
 
-- The **concepts** (PSD, P80, Bond's law, segregation, sampling theory, image-analysis pipeline) are standard and well established.
+- The **concepts** (PSD, P80, Bond's law, segregation, sampling theory, image-analysis pipeline, flotation kinetics, grade-recovery, reagents) are standard and well established.
 - **Numbers, vendor names, site names and company ownership** are the most likely to be outdated or approximate. They are marked with *"Verify with an expert"* boxes.
 - For anything you will **present to a customer as fact**, check the primary source listed below.
 
@@ -23,3 +23,4 @@ The pages in this site were **written by an AI assistant (Claude)** as a learnin
 ## Domains
 
 - [Mining: Belt Granulometry](mining-granulometry.md)
+- [Mining: Copper Flotation](flotation.md)

@@ -26,3 +26,14 @@
 *[TOS]: Theory Of Sampling (Pierre Gy)
 *[JKMRC]: Julius Kruttschnitt Mineral Research Centre (University of Queensland) — key comminution research centre
 *[LiDAR]: Light Detection And Ranging — laser-based 3D measurement
+*[Jg]: Superficial gas velocity — air flow rate divided by the cell cross-section area (cm/s)
+*[XRF]: X-ray fluorescence — the technique used by on-stream analysers to measure elements in slurry
+*[OSA]: On-stream analyser — online elemental analyser (Cu, Fe, Mo...) fed by a multiplexer
+*[MIBC]: Methyl isobutyl carbinol — a common frother
+*[PAX]: Potassium amyl xanthate — a common collector
+*[SIPX]: Sodium isopropyl xanthate — a common collector
+*[NaHS]: Sodium hydrosulphide — depresses copper minerals in the molybdenum plant
+*[CCC]: Critical coalescence concentration — frother dose above which bubbles stop getting smaller
+*[LIMS]: Laboratory Information Management System
+*[TC/RC]: Treatment and refining charges paid to the smelter
+*[PSI]: Particle size indicator / monitor on the cyclone overflow

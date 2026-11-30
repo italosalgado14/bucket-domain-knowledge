@@ -78,6 +78,10 @@ extra_javascript:
   - javascripts/sims/psd-explorer.js
   - javascripts/sims/belt-camera.js
   - javascripts/sims/sag-mill.js
+  - javascripts/sims/flotation-model.js
+  - javascripts/sims/flot-cell.js
+  - javascripts/sims/flot-kinetics.js
+  - javascripts/sims/flot-circuit.js
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
 
 nav:
@@ -102,6 +106,24 @@ nav:
           - Size curve explorer: mining-granulometry/lab/psd-explorer.md
           - Belt camera simulator: mining-granulometry/lab/belt-camera.md
           - SAG mill simulator: mining-granulometry/lab/sag-mill.md
+  - "Mining: Copper Flotation":
+      - flotation/index.md
+      - 1. Key concepts: flotation/key-concepts.md
+      - 2. The process flow: flotation/process-flow.md
+      - 3. Inside the flotation cell: flotation/inside-the-cell.md
+      - 4. Measuring flotation: flotation/measuring-flotation.md
+      - 5. Variables to measure and control: flotation/variables.md
+      - 6. Numbers and rules of thumb: flotation/numbers.md
+      - 7. Talking with customers: flotation/talking-with-customers.md
+      - 8. Where software fits: flotation/where-software-fits.md
+      - 9. Glossary (EN / ES-CL): flotation/glossary.md
+      - 10. Check yourself: flotation/check-yourself.md
+      - Interactive lab:
+          - flotation/lab/index.md
+          - Flotation cell: flotation/lab/cell.md
+          - Kinetics and grade-recovery: flotation/lab/kinetics.md
+          - Flotation circuit: flotation/lab/circuit.md
   - References:
       - references/index.md
       - "Mining: Belt Granulometry": references/mining-granulometry.md
+      - "Mining: Copper Flotation": references/flotation.md

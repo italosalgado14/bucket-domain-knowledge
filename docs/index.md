@@ -21,6 +21,15 @@ The target level is **basic to intermediate**: enough to follow a technical meet
     [:octicons-arrow-right-24: Start here](mining-granulometry/index.md) ·
     [:material-play-circle-outline: Interactive lab](mining-granulometry/lab/index.md)
 
+-   :material-flask-outline: **Mining: Copper Flotation**
+
+    ---
+
+    How copper minerals are separated from waste with air bubbles: grade and recovery, the rougher-cleaner circuit, what happens inside a cell, how plants measure results, and where software adds value.
+
+    [:octicons-arrow-right-24: Start here](flotation/index.md) ·
+    [:material-play-circle-outline: Interactive lab](flotation/lab/index.md)
+
 -   :material-plus-box-outline: **Next domain**
 
     ---

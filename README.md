@@ -1,6 +1,6 @@
 # Domain Knowledge Bucket
 
-Plain-language explanations of industrial domains, published as a static site with [MkDocs Material](https://squidfunk.github.io/mkdocs-material/).
+Plain-language explanations of industrial domains, published as a static site with [Zensical](https://zensical.org/) (the successor of MkDocs Material, from the same team). Zensical reads `mkdocs.yml` directly.
 
 ## Run locally
 
@@ -8,8 +8,13 @@ Plain-language explanations of industrial domains, published as a static site wi
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-mkdocs serve          # open http://127.0.0.1:8000
+zensical serve        # open http://127.0.0.1:8000
+zensical build        # writes the static site to site/
 ```
+
+## Publishing
+
+Every push to `main` runs `.github/workflows/deploy.yml`: it builds with Zensical and pushes `site/` to the `gh-pages` branch, which GitHub Pages serves.
 
 ## Structure
 

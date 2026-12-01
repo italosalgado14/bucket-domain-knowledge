@@ -68,6 +68,8 @@
 | [Postharvest and export](../fruit-growing/postharvest-and-export.md) | B2, C1, C3, C6 |
 | [Variables](../fruit-growing/variables.md), [Numbers](../fruit-growing/numbers.md) | C1, C2, C4, C7 |
 | [Talking with customers](../fruit-growing/talking-with-customers.md), [Where software fits](../fruit-growing/where-software-fits.md) | R1, C7 |
+| [Glossary](../fruit-growing/glossary.md) | C7 |
+| [Check yourself](../fruit-growing/check-yourself.md) | R1, R3, C1, C2 |
 | [Interactive lab](../fruit-growing/lab/index.md) | R1, R3, R4 (directions). The leaf-area, size distribution, price, visibility, maturity curve, rain cracking and storage loss models are **teaching forms written for this site**, with illustrative prices |
 
 ---

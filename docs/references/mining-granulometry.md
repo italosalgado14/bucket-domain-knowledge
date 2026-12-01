@@ -80,6 +80,8 @@
 | [Numbers](../mining-granulometry/numbers.md) | B1, B2, C1, C5 |
 | [Talking with customers](../mining-granulometry/talking-with-customers.md) | C3, C5 |
 | [Where software fits](../mining-granulometry/where-software-fits.md) | C4, C5 |
+| [Glossary](../mining-granulometry/glossary.md) | C5 |
+| [Check yourself](../mining-granulometry/check-yourself.md) | B1, B3, R4, C5 |
 | [Interactive lab](../mining-granulometry/lab/index.md) | R1, R2, R4 (equations), B2, B3 (behaviour). The segregation, detection, power-curve and control models are **simplified teaching models written for this site**, not taken from a specific source |
 
 ---

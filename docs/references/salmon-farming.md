@@ -71,6 +71,8 @@
 | [Problems and risks](../salmon-farming/problems.md) | B3, C1, C3, R3, R4, R8, R9 |
 | [Variables](../salmon-farming/variables.md), [Numbers](../salmon-farming/numbers.md) | C2, C4, C5, R3 |
 | [Talking with customers](../salmon-farming/talking-with-customers.md), [Where software fits](../salmon-farming/where-software-fits.md) | C5, R5 |
+| [Glossary](../salmon-farming/glossary.md) | C5 |
+| [Check yourself](../salmon-farming/check-yourself.md) | R1, R5, C1, C2, C3 |
 | [Interactive lab](../salmon-farming/lab/index.md) | R1 (TGC), R3 (LOS, Q₁₀). Net deformation, size-depth segregation, catch bias, oxygen consumption and water exchange are **teaching forms written for this site** |
 
 ---

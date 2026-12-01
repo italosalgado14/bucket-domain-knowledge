@@ -33,6 +33,7 @@ docs/
 2. Add it to `nav:` in `mkdocs.yml` (between the existing domains and `References`).
 3. Add `docs/references/<new-domain>.md` and link it in the References nav.
 4. Add a card on `docs/index.md`.
+5. Run `python3 scripts/sync_page_refs.py`: it copies each page's sources (from the "Which page uses which sources" table of the references page) into a **Sources for this page** section at the end of that page. Run it again whenever a references page changes; never edit those generated sections by hand.
 
 ## Publish
 

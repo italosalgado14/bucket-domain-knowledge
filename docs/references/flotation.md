@@ -74,6 +74,8 @@
 | [Numbers](../flotation/numbers.md) | B1, B4, C4 |
 | [Talking with customers](../flotation/talking-with-customers.md) | C4 |
 | [Where software fits](../flotation/where-software-fits.md) | R5, R6, B6, C4 |
+| [Glossary](../flotation/glossary.md) | C4 |
+| [Check yourself](../flotation/check-yourself.md) | B1, R4, R5, C4 |
 | [Interactive lab](../flotation/lab/index.md) | R1, R2, R4 (equations); B1 (two-product formula, kinetics). The bubble-size, attachment, detachment, froth-recovery, liberation and composite models are **simplified teaching forms written for this site**, not taken from a specific source |
 
 ---

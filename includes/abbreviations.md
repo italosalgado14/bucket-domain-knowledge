@@ -52,3 +52,10 @@
 *[PRS]: Porcentaje de reducción de siembra — stocking reduction scheme
 *[ROV]: Remotely operated vehicle
 *[ADCP]: Acoustic Doppler current profiler
+*[CTIFL]: Centre Technique Interprofessionnel des Fruits et Légumes — French institute whose colour chart is used to grade cherry maturity
+*[SSC]: Soluble solids content — sugar content, measured in °Brix
+*[SAG]: Servicio Agrícola y Ganadero — Chilean agriculture and livestock service (phytosanitary authority)
+*[ODEPA]: Oficina de Estudios y Políticas Agrarias — Chilean agricultural policy office
+*[ASOEX]: Asociación de Exportadores de Frutas de Chile (now Frutas de Chile)
+*[UNECE]: United Nations Economic Commission for Europe — publishes fruit quality standards
+*[1-MCP]: 1-methylcyclopropene — ethylene inhibitor used to extend storage life of pears and apples

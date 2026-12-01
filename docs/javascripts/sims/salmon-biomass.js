@@ -99,8 +99,9 @@
         vlines: [{ x: trueMean / 1000, label: "true mean", color: "s1" }, { x: st.mean / 1000, color: "s2" }]
       });
 
+      const setTitle = (t) => { cSweep.o.title = t; const el = cSweep.wrap.querySelector(".sim-chart-title"); if (el) el.textContent = t; };
       if (cam) {
-        cSweep.o.title = "Bias by camera depth";
+        setTitle("Bias by camera depth");
         cSweep.o.xDomain = [2, 16]; cSweep.o.xTicks = [2, 4, 6, 8, 10, 12, 14, 16]; cSweep.o.xLabel = "camera depth (m)";
         cSweep.o.tipX = (v) => v.toFixed(1) + " m";
         const pts = [];
@@ -110,7 +111,7 @@
         }
         cSweep.set({ series: [{ name: "Error", color: "s2", points: pts }], vlines: [{ x: zc.get(), label: "camera" }], hlines: [{ y: 0, label: "no bias" }] });
       } else {
-        cSweep.o.title = "Random error vs number of fish weighed";
+        setTitle("Random error vs number of fish weighed");
         cSweep.o.xDomain = [10, 300]; cSweep.o.xTicks = [10, 50, 100, 150, 200, 250, 300]; cSweep.o.xLabel = "fish weighed";
         cSweep.o.tipX = (v) => v.toFixed(0) + " fish";
         const sd = M.stats(pop.map((f) => f.w)).sd;

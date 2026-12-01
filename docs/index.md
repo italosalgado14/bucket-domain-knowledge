@@ -39,6 +39,15 @@ The target level is **basic to intermediate**: enough to follow a technical meet
     [:octicons-arrow-right-24: Start here](salmon-farming/index.md) ·
     [:material-play-circle-outline: Interactive lab](salmon-farming/lab/index.md)
 
+-   :material-fruit-cherries: **Agriculture: Cherries & Pears**
+
+    ---
+
+    Why growers count fruit and measure its size, which harvest variables they control (colour, firmness, sugar, starch, size, time to cold), and how the export market (China for cherries) shapes every decision.
+
+    [:octicons-arrow-right-24: Start here](fruit-growing/index.md) ·
+    [:material-play-circle-outline: Interactive lab](fruit-growing/lab/index.md)
+
 -   :material-plus-box-outline: **Next domain**
 
     ---

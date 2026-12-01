@@ -86,6 +86,10 @@ extra_javascript:
   - javascripts/sims/salmon-growth.js
   - javascripts/sims/salmon-biomass.js
   - javascripts/sims/salmon-oxygen.js
+  - javascripts/sims/fruit-model.js
+  - javascripts/sims/fruit-cropload.js
+  - javascripts/sims/fruit-count.js
+  - javascripts/sims/fruit-harvest.js
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
 
 nav:
@@ -145,8 +149,27 @@ nav:
           - Growth and cage density: salmon-farming/lab/growth.md
           - Fish size and biomass estimation: salmon-farming/lab/biomass.md
           - Oxygen in the cage: salmon-farming/lab/oxygen.md
+  - "Agriculture: Cherries & Pears":
+      - fruit-growing/index.md
+      - 1. Key concepts: fruit-growing/key-concepts.md
+      - 2. The season: fruit-growing/the-season.md
+      - 3. Counting and sizing fruit: fruit-growing/counting-and-sizing.md
+      - 4. Harvest variables: fruit-growing/harvest-variables.md
+      - 5. Postharvest and export: fruit-growing/postharvest-and-export.md
+      - 6. Variables to measure and control: fruit-growing/variables.md
+      - 7. Numbers and rules of thumb: fruit-growing/numbers.md
+      - 8. Talking with customers: fruit-growing/talking-with-customers.md
+      - 9. Where software fits: fruit-growing/where-software-fits.md
+      - 10. Glossary (EN / ES-CL): fruit-growing/glossary.md
+      - 11. Check yourself: fruit-growing/check-yourself.md
+      - Interactive lab:
+          - fruit-growing/lab/index.md
+          - Crop load and fruit size: fruit-growing/lab/crop-load.md
+          - Counting fruit with a camera: fruit-growing/lab/counting.md
+          - Harvest timing: fruit-growing/lab/harvest-timing.md
   - References:
       - references/index.md
       - "Mining: Belt Granulometry": references/mining-granulometry.md
       - "Mining: Copper Flotation": references/flotation.md
       - "Aquaculture: Salmon Farming": references/salmon-farming.md
+      - "Agriculture: Cherries & Pears": references/fruit-growing.md

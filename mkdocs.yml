@@ -82,6 +82,10 @@ extra_javascript:
   - javascripts/sims/flot-cell.js
   - javascripts/sims/flot-kinetics.js
   - javascripts/sims/flot-circuit.js
+  - javascripts/sims/salmon-model.js
+  - javascripts/sims/salmon-growth.js
+  - javascripts/sims/salmon-biomass.js
+  - javascripts/sims/salmon-oxygen.js
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
 
 nav:
@@ -123,7 +127,26 @@ nav:
           - Flotation cell: flotation/lab/cell.md
           - Kinetics and grade-recovery: flotation/lab/kinetics.md
           - Flotation circuit: flotation/lab/circuit.md
+  - "Aquaculture: Salmon Farming":
+      - salmon-farming/index.md
+      - 1. Key concepts: salmon-farming/key-concepts.md
+      - 2. The production cycle: salmon-farming/production-cycle.md
+      - 3. The cage: salmon-farming/the-cage.md
+      - 4. Measuring fish size and biomass: salmon-farming/measuring-fish.md
+      - 5. Problems and risks: salmon-farming/problems.md
+      - 6. Variables to measure and control: salmon-farming/variables.md
+      - 7. Numbers and rules of thumb: salmon-farming/numbers.md
+      - 8. Talking with customers: salmon-farming/talking-with-customers.md
+      - 9. Where software fits: salmon-farming/where-software-fits.md
+      - 10. Glossary (EN / ES-CL): salmon-farming/glossary.md
+      - 11. Check yourself: salmon-farming/check-yourself.md
+      - Interactive lab:
+          - salmon-farming/lab/index.md
+          - Growth and cage density: salmon-farming/lab/growth.md
+          - Fish size and biomass estimation: salmon-farming/lab/biomass.md
+          - Oxygen in the cage: salmon-farming/lab/oxygen.md
   - References:
       - references/index.md
       - "Mining: Belt Granulometry": references/mining-granulometry.md
       - "Mining: Copper Flotation": references/flotation.md
+      - "Aquaculture: Salmon Farming": references/salmon-farming.md

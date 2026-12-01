@@ -30,6 +30,15 @@ The target level is **basic to intermediate**: enough to follow a technical meet
     [:octicons-arrow-right-24: Start here](flotation/index.md) ·
     [:material-play-circle-outline: Interactive lab](flotation/lab/index.md)
 
+-   :material-fish: **Aquaculture: Salmon Farming**
+
+    ---
+
+    How salmon are farmed in sea cages in southern Chile: growth, biomass and density, how fish size is measured with cameras and samples, and the risks (lice, SRS, algal blooms, low oxygen, escapes).
+
+    [:octicons-arrow-right-24: Start here](salmon-farming/index.md) ·
+    [:material-play-circle-outline: Interactive lab](salmon-farming/lab/index.md)
+
 -   :material-plus-box-outline: **Next domain**
 
     ---

@@ -37,3 +37,18 @@
 *[LIMS]: Laboratory Information Management System
 *[TC/RC]: Treatment and refining charges paid to the smelter
 *[PSI]: Particle size indicator / monitor on the cyclone overflow
+*[TGC]: Thermal growth coefficient — growth model based on degree-days
+*[FCR]: Feed conversion ratio — feed given / biomass gained
+*[SGR]: Specific growth rate — % body weight gained per day
+*[SRS]: Salmonid rickettsial septicaemia — bacterial disease caused by Piscirickettsia salmonis
+*[ISA]: Infectious salmon anaemia — viral disease
+*[HO]: Hembras ovígeras — ovigerous (egg-carrying) female sea lice
+*[CAD]: Centro de alta diseminación — farm above the sea lice threshold
+*[ACS]: Agrupación de concesiones de salmónidos — farming neighbourhood ("barrio")
+*[FAN]: Floración algal nociva — harmful algal bloom
+*[RAS]: Recirculating aquaculture system — land-based tanks that reuse water
+*[INFA]: Informe ambiental — environmental report on seabed and water condition
+*[LOS]: Limiting oxygen saturation — oxygen level below which fish cannot meet their oxygen needs
+*[PRS]: Porcentaje de reducción de siembra — stocking reduction scheme
+*[ROV]: Remotely operated vehicle
+*[ADCP]: Acoustic Doppler current profiler

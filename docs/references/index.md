@@ -24,3 +24,4 @@ The pages in this site were **written by an AI assistant (Claude)** as a learnin
 
 - [Mining: Belt Granulometry](mining-granulometry.md)
 - [Mining: Copper Flotation](flotation.md)
+- [Aquaculture: Salmon Farming](salmon-farming.md)
